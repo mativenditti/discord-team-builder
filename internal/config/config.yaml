@@ -1,4 +1,0 @@
-app:
-  name: "discord-team-builder"
-  environment: "development"
-  port: 8080

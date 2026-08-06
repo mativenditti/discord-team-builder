@@ -1,0 +1,27 @@
+{
+  "name": "discord-team-builder",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Discord team builder bot",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.x"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "register": "node register.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "Matias Venditti",
+  "dependencies": {
+    "discord-interactions": "^4.0.0",
+    "discord.js": "^14.27.0",
+    "dotenv": "^16.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.8.0",
+    "nodemon": "^3.0.0"
+  }
+}
